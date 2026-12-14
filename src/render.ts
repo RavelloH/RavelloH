@@ -1,83 +1,103 @@
-import {languages, projects, sumStars, type Model, type Snapshot} from "./collect.ts";
+import {languages, projects, sumStars, type Model, type Snapshot, type Repo} from "./collect.ts";
 
-const esc = (s: unknown) => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]!));
-const fmt = (n:number) => new Intl.NumberFormat("en-US").format(n);
-const palette = {
- light:{fg:"#24292f",muted:"#57606a",line:"#d0d7de",blue:"#0969da",empty:"#ebedf0",green:["#ebedf0","#9be9a8","#40c463","#30a14e","#216e39"],other:"#8c959f"},
- dark:{fg:"#e6edf3",muted:"#9198a1",line:"#30363d",blue:"#58a6ff",empty:"#21262d",green:["#21262d","#0e4429","#006d32","#26a641","#39d353"],other:"#6e7681"}
+const esc=(s:unknown)=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]!));
+const fmt=(n:number)=>new Intl.NumberFormat("en-US").format(n);
+const palette={
+ light:{bg:"#ffffff",fg:"#17212b",muted:"#455565",line:"#c5cdd6",blue:"#0755a3",empty:"#e9edf1",green:["#e9edf1","#9bd9a8","#46a758","#23823b","#17652d"],open:"#1a7f37",merged:"#8250df",closed:"#b42324",other:"#687787"},
+ dark:{bg:"#0d1117",fg:"#e6edf3",muted:"#a6b0ba",line:"#303b48",blue:"#58a6ff",empty:"#21262d",green:["#21262d","#0e4429","#006d32","#26a641","#39d353"],open:"#3fb950",merged:"#bc8cff",closed:"#f85149",other:"#89929b"}
 };
-export type Theme = keyof typeof palette;
-const levels = ["NONE","FIRST_QUARTILE","SECOND_QUARTILE","THIRD_QUARTILE","FOURTH_QUARTILE"];
-export function render(m:Model,history:Snapshot[],theme:Theme):string {
-  const c=palette[theme], a=m.activity, cal=a.contributionCalendar;
-  const W=960, H=history.length>1?840:724;
-  const parts:string[]=[];
-  const t=(x:number,y:number,s:unknown,size=15,color=c.fg,weight=400,anchor="start")=>parts.push('<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+color+'" font-weight="'+weight+'" text-anchor="'+anchor+'">'+esc(s)+'</text>');
-  const line=(x1:number,y1:number,x2:number,y2:number)=>parts.push('<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c.line+'"/>');
-  const rect=(x:number,y:number,w:number,h:number,fill:string,rx=0)=>parts.push('<rect x="'+x+'" y="'+y+'" width="'+Math.max(0,w)+'" height="'+h+'" rx="'+rx+'" fill="'+esc(fill)+'"/>');
-  const heading=(x:number,y:number,s:string)=>t(x,y,s,17,c.blue,600);
-  const label=(x:number,y:number,s:string)=>t(x,y,s,13,c.muted);
-  const metric=(x:number,y:number,n:number,s:string)=>{t(x,y,fmt(n),29,c.fg,600);label(x,y+21,s)};
-  // Four-column Swiss grid. No card backgrounds, shadows or foreignObject.
-  t(24,39,m.login,28,c.blue,700);
-  label(24,61,"Joined GitHub "+m.createdAt.slice(0,4));
-  t(936,37,"GITHUB / DEVELOPMENT",12,c.muted,600,"end");
-  t(936,60,"Updated "+m.date+" UTC",12,c.muted,400,"end");
-  line(24,78,936,78);
-  heading(24,105,"Overview");
-  const metrics:[[number,string],[number,string],[number,string],[number,string]]=[[sumStars(m),"Stars received"],[m.repos.length,"Public original repositories"],[m.followers,"Followers"],[m.repos.reduce((n,r)=>n+r.forkCount,0),"Forks received"]];
-  metrics.forEach(([n,s],i)=>metric(24+i*234,146,n,s));
-  line(24,186,936,186);
-  heading(24,212,"Contributions");
-  t(936,212,fmt(cal.totalContributions)+" contributions · rolling year",14,c.muted,400,"end");
-  const weeks=cal.weeks, dx=Math.min(16.9,912/weeks.length), cell=Math.min(13.2,dx-2.5), y0=246;
-  let lastMonth="",lastLabel=-99;
-  weeks.forEach((week,i)=>{
-    const day=week.contributionDays[0];
-    if(day){const month=day.date.slice(0,7); if(month!==lastMonth){if(i-lastLabel>=3){t(24+i*dx,239,new Intl.DateTimeFormat("en",{month:"short",timeZone:"UTC"}).format(new Date(day.date+"T00:00:00Z")),11,c.muted);lastLabel=i}lastMonth=month;}}
-    for(const d of week.contributionDays){
-      const y=new Date(d.date+"T00:00:00Z").getUTCDay();
-      const color=c.green[Math.max(0,levels.indexOf(d.contributionLevel))];
-      parts.push('<rect x="'+(24+i*dx).toFixed(2)+'" y="'+(y0+y*16)+'" width="'+cell.toFixed(2)+'" height="'+cell.toFixed(2)+'" rx="2" fill="'+color+'"><title>'+esc(d.date+": "+d.contributionCount+" contributions")+'</title></rect>');
-    }
-  });
-  label(24,374,"GitHub contribution calendar");
-  t(808,374,"Less",11,c.muted); c.green.forEach((color,i)=>rect(838+i*14,364,11,11,color,2));t(936,374,"More",11,c.muted,400,"end");
-  const acts=[[a.totalCommitContributions,"Commits"],[a.totalPullRequestContributions,"Pull requests"],[a.totalIssueContributions,"Issues"],[a.totalPullRequestReviewContributions,"PR reviews"]] as const;
-  acts.forEach(([n,s],i)=>metric(24+i*234,410,n,s));
-  line(24,448,936,448);
-  heading(24,476,"Languages");
-  t(936,476,"Public original repositories · by bytes",13,c.muted,400,"end");
-  const lang=languages(m.repos); let x=24;
-  rect(24,493,912,9,c.empty,2);
-  for(const l of lang.items){const w=lang.total?912*l.size/lang.total:0;rect(x,493,w,9,l.color&&/^#[0-9a-f]{6}$/i.test(l.color)?l.color:c.other);x+=w}
-  lang.items.forEach((l,i)=>{
-    const px=24+(i%4)*234, py=527+Math.floor(i/4)*22;
-    rect(px,py-10,8,8,l.color&&/^#[0-9a-f]{6}$/i.test(l.color)?l.color:c.other,1);
-    t(px+15,py,l.name,13,c.fg);t(px+211,py,(100*l.size/lang.total).toFixed(1)+"%",12,c.muted,400,"end");
-  });
-  line(24,566,936,566);
-  heading(24,594,"Selected projects");
-  for(const [i,p] of projects.entries()){
-    const r=m.repos.find(r=>r.name===p)!; const px=24+i*468;
-    t(px,621,p,20,c.fg,600);
-    t(px,643,fmt(r.stargazerCount)+" stars  /  "+fmt(r.forkCount)+" forks",13,c.muted);
-    t(px,663,p==="InsightFlare"?"Privacy-friendly analytics on Cloudflare":"A Next.js-based dynamic CMS",13,c.muted);
-  }
-  line(24,681,936,681);
-  const first=history[0], last=history.at(-1);
-  if(first&&last&&history.length>1){
-    heading(24,707,"Star growth");
-    const min=Math.min(...history.map(h=>h.stars)),max=Math.max(...history.map(h=>h.stars));
-    const start=Date.parse(first.date),end=Date.parse(last.date);
-    const delta=last.stars-first.stars;
-    t(936,707,(delta>=0?"+":"")+fmt(delta)+" net stars",14,c.muted,400,"end");
-    line(24,778,936,778);
-    const points=history.map(h=>[24+912*(Date.parse(h.date)-start)/Math.max(1,end-start), 770-42*(h.stars-min)/Math.max(1,max-min)]);
-    parts.push('<polyline points="'+points.map(p=>p.map(n=>n.toFixed(2)).join(",")).join(" ")+'" fill="none" stroke="'+c.blue+'" stroke-width="2" stroke-linejoin="round"/>');
-    label(24,798,first.date+" · "+fmt(first.stars));t(936,798,last.date+" · "+fmt(last.stars),13,c.muted,400,"end");
-    label(24,824,"Daily snapshots · observed totals");
-  }else label(24,705,"Daily star history · tracking since "+m.date);
-  t(936,H-19,"SOURCE: GITHUB GRAPHQL API",11,c.muted,500,"end");
-  return '<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" role="img" aria-labelledby="title desc" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><title id="title">'+esc(m.login+" development metrics")+'</title><desc id="desc">'+esc(fmt(sumStars(m))+" stars, "+fmt(cal.totalContributions)+" rolling-year contributions. Public repository statistics, contribution calendar, languages and selected projects.")+'</desc>'+parts.join("\n")+'</svg>\n';
+export type Theme=keyof typeof palette;
+const levels=["NONE","FIRST_QUARTILE","SECOND_QUARTILE","THIRD_QUARTILE","FOURTH_QUARTILE"];
+export function repoStatus(repos:Repo[]){
+  const sum=(key:"openIssues"|"closedIssues"|"openPRs"|"mergedPRs"|"closedPRs")=>repos.reduce((n,r)=>n+r[key].totalCount,0);
+  return {issues:[sum("openIssues"),sum("closedIssues")],prs:[sum("openPRs"),sum("mergedPRs"),sum("closedPRs")]};
+}
+export function activityDetails(m:Model){
+ const days=m.activity.contributionCalendar.weeks.flatMap(w=>w.contributionDays).sort((a,b)=>a.date.localeCompare(b.date));
+ let streak=0,longest=0,active=0;
+ for(const d of days){if(d.contributionCount>0){active++;streak++;longest=Math.max(longest,streak)}else streak=0}
+ const current=days.at(-1)?.contributionCount===0?(()=>{let n=0;for(let i=days.length-2;i>=0&&days[i].contributionCount>0;i--)n++;return n})():streak;
+ return {active,longest,current,average:days.length?m.activity.contributionCalendar.totalContributions/days.length:0};
+}
+export function render(m:Model,history:Snapshot[],theme:Theme):string{
+ const c=palette[theme],a=m.activity,cal=a.contributionCalendar,u=m.community;
+ const W=1200,L=12,R=1188,I=1176,H=history.length>1?1088:962;
+ const parts:string[]=[];
+ const t=(x:number,y:number,s:unknown,size=19,color=c.fg,weight=400,anchor="start")=>parts.push('<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+color+'" font-weight="'+weight+'" text-anchor="'+anchor+'">'+esc(s)+'</text>');
+ const line=(x1:number,y1:number,x2:number,y2:number)=>parts.push('<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c.line+'"/>');
+ const rect=(x:number,y:number,w:number,h:number,fill:string,rx=0,stroke?:string)=>parts.push('<rect x="'+x+'" y="'+y+'" width="'+Math.max(0,w)+'" height="'+h+'" rx="'+rx+'" fill="'+esc(fill)+'"'+(stroke?' stroke="'+stroke+'"':'')+'/>');
+ const heading=(x:number,y:number,s:string)=>t(x,y,s,21,c.blue,600);
+ const label=(x:number,y:number,s:unknown)=>t(x,y,s,17,c.muted);
+ const metric=(x:number,y:number,n:number,s:string)=>{t(x,y,fmt(n),35,c.fg,650);label(x,y+22,s)};
+ const kv=(x:number,y:number,w:number,s:string,n:string|number)=>{label(x,y,s);t(x+w,y,typeof n==="number"?fmt(n):n,18,c.fg,550,"end")};
+ const section=(y:number)=>line(L,y,R,y);
+ const stats=repoStatus(m.repos);
+ const status=(x:number,y:number,w:number,values:number[],names:string[],colors:string[])=>{
+   const total=values.reduce((n,v)=>n+v,0);rect(x,y,w,10,c.empty,1);
+   let pos=x;values.forEach((n,i)=>{const size=total?w*n/total:0; if(size>0)rect(pos,y,size,10,colors[i]);pos+=size});
+   values.forEach((n,i)=>{const px=x+i*w/values.length;rect(px,y+24,9,9,colors[i],1);t(px+16,y+34,names[i],16,c.muted);t(px+16,y+56,fmt(n),23,c.fg,600)});
+ };
+ rect(0,0,W,H,c.bg);
+ t(L,38,m.login,32,c.blue,700);
+ label(L,63,"Joined GitHub "+m.createdAt.slice(0,4)+"  /  Debug the life.");
+ t(R,35,"GITHUB / DEVELOPMENT",14,c.muted,600,"end");
+ t(R,62,"Updated "+m.date+" UTC",15,c.muted,400,"end");
+ section(80);
+ const cols=[L,L+300,L+600,L+900];
+ [[sumStars(m),"Stars received"],[m.repos.length,"Public original repositories"],[m.followers,"Followers"],[m.repos.reduce((n,r)=>n+r.forkCount,0),"Forks received"]].forEach(([n,s],i)=>metric(cols[i],126,n as number,s as string));
+ section(166);
+ const groupW=350, groupX=[L,412,812];
+ heading(groupX[0],194,"Activity");heading(groupX[1],194,"Community");heading(groupX[2],194,"Repositories");
+ label(groupX[0],217,"Lifetime · GitHub visible totals");
+ label(groupX[1],217,"GitHub visible totals");
+ label(groupX[2],217,"Public originals");
+ const rows=[
+ [["Public PRs opened",u.authoredPRs],["Public issues opened",u.authoredIssues],["Issue comments",u.issueComments],["Discussions started",u.discussions],["Discussion comments",u.discussionComments]],
+ [["Following",u.following],["Repositories starred",u.starred],["Repositories watching",u.watching],["Public gists",u.gists],["Contributed repositories",u.contributedTo]],
+ [["Releases",m.repos.reduce((n,r)=>n+r.releases.totalCount,0)],["Watchers",m.repos.reduce((n,r)=>n+r.watchers.totalCount,0)],["Disk usage",(m.repos.reduce((n,r)=>n+r.diskUsage,0)/1048576).toFixed(2)+" GiB"],["Issues",stats.issues.reduce((n,v)=>n+v,0)],["Pull requests",stats.prs.reduce((n,v)=>n+v,0)]]
+ ] as const;
+ rows.forEach((group,i)=>group.forEach(([s,n],j)=>kv(groupX[i],246+j*25,groupW,s,n)));
+ section(365);
+ heading(L,394,"Issues & pull requests");
+ t(R,394,"Across all owned public original repositories",16,c.muted,400,"end");
+ const half=568;
+ t(L,424,"Issues",19,c.fg,600);t(620,424,"Pull requests",19,c.fg,600);
+ status(L,437,half,stats.issues,["Open","Closed"],[c.open,c.merged]);
+ status(620,437,half,stats.prs,["Open","Merged","Closed"],[c.open,c.merged,c.closed]);
+ section(514);
+ heading(L,542,"Contributions");
+ t(R,542,fmt(cal.totalContributions)+" contributions · rolling year",18,c.fg,500,"end");
+ const dx=I/cal.weeks.length,cell=Math.min(17.5,dx-3),y0=578;
+ let lastMonth="",lastLabel=-99;
+ cal.weeks.forEach((week,i)=>{
+  const d=week.contributionDays[0];
+  if(d){const month=d.date.slice(0,7);if(month!==lastMonth){if(i-lastLabel>=3){t(L+i*dx,568,new Intl.DateTimeFormat("en",{month:"short",timeZone:"UTC"}).format(new Date(d.date+"T00:00:00Z")),15,c.muted);lastLabel=i}lastMonth=month}}
+  for(const day of week.contributionDays){const y=new Date(day.date+"T00:00:00Z").getUTCDay();parts.push('<rect x="'+(L+i*dx).toFixed(2)+'" y="'+(y0+y*19)+'" width="'+cell.toFixed(2)+'" height="'+cell.toFixed(2)+'" rx="2" fill="'+c.green[Math.max(0,levels.indexOf(day.contributionLevel))]+'"><title>'+esc(day.date+": "+day.contributionCount+" contributions")+'</title></rect>')}
+ });
+ const detail=activityDetails(m);
+ label(L,728,fmt(detail.active)+" active days · "+detail.longest+" day longest streak · "+detail.current+" day current streak · "+detail.average.toFixed(1)+" / day");
+ t(1010,728,"Less",14,c.muted);c.green.forEach((color,i)=>rect(1052+i*18,715,15,15,color,2));t(R,728,"More",14,c.muted,400,"end");
+ const acts=[[a.totalCommitContributions,"Commits"],[a.totalPullRequestContributions,"Pull requests"],[a.totalIssueContributions,"Issues"],[a.totalPullRequestReviewContributions,"PR reviews"]] as const;
+ acts.forEach(([n,s],i)=>{t(cols[i],756,fmt(n),21,c.fg,650);label(cols[i]+100,756,s)});
+ section(773);
+ // Dense two-column bottom section: languages on the left, projects on the right.
+ heading(L,802,"Languages");heading(620,802,"Featured repositories");
+ const lang=languages(m.repos);
+ const langW=568;let lx=L;
+ rect(L,815,langW,9,c.empty,1);
+ for(const l of lang.items){const w=lang.total?langW*l.size/lang.total:0;rect(lx,815,w,9,l.color&&/^#[0-9a-f]{6}$/i.test(l.color)?l.color:c.other);lx+=w}
+ lang.items.forEach((l,i)=>{const px=L+(i%2)*286,py=847+Math.floor(i/2)*20;rect(px,py-11,9,9,l.color&&/^#[0-9a-f]{6}$/i.test(l.color)?l.color:c.other,1,c.line);t(px+16,py,l.name,16,c.fg);t(px+258,py,(100*l.size/lang.total).toFixed(1)+"%",15,c.muted,400,"end")});
+ projects.forEach((p,i)=>{const r=m.repos.find(r=>r.name===p)!;const y=830+i*56;t(620,y,p,20,c.blue,600);t(R,y,fmt(r.stargazerCount)+" stars / "+fmt(r.forkCount)+" forks",17,c.fg,500,"end");label(620,y+20,p==="InsightFlare"?"Privacy-friendly web analytics on Cloudflare":"A Next.js-based dynamic CMS");t(620,y+40,"Issues "+fmt(r.openIssues.totalCount)+" open / "+fmt(r.closedIssues.totalCount)+" closed · PRs "+fmt(r.openPRs.totalCount)+" open / "+fmt(r.mergedPRs.totalCount)+" merged / "+fmt(r.closedPRs.totalCount)+" closed",15,c.muted)});
+ const first=history[0],last=history.at(-1);
+ section(944);
+ if(first&&last&&history.length>1){
+   heading(L,973,"Star growth");
+   const min=Math.min(...history.map(h=>h.stars)),max=Math.max(...history.map(h=>h.stars)),start=Date.parse(first.date),end=Date.parse(last.date),delta=last.stars-first.stars;
+   t(R,973,(delta>=0?"+":"")+fmt(delta)+" net stars",18,c.fg,500,"end");
+   const points=history.map(h=>[L+I*(Date.parse(h.date)-start)/Math.max(1,end-start),1036-45*(h.stars-min)/Math.max(1,max-min)]);
+   line(L,1039,R,1039);parts.push('<polyline points="'+points.map(p=>p.map(n=>n.toFixed(2)).join(",")).join(" ")+'" fill="none" stroke="'+c.blue+'" stroke-width="2" stroke-linejoin="round"/>');
+   label(L,1060,first.date+" · "+fmt(first.stars));t(R,1060,last.date+" · "+fmt(last.stars),17,c.muted,400,"end");
+   t(R,1079,"SOURCE: GITHUB GRAPHQL API",12,c.muted,500,"end");
+ }else {t(L,957,"Star history · tracking since "+m.date,12,c.muted);t(R,957,"SOURCE: GITHUB GRAPHQL API",12,c.muted,500,"end")}
+ return '<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" role="img" aria-labelledby="title desc" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><title id="title">'+esc(m.login+" development metrics")+'</title><desc id="desc">'+esc(fmt(sumStars(m))+" stars, "+fmt(cal.totalContributions)+" rolling-year contributions. Public repository statistics, issue and pull request states, contribution calendar, languages and featured projects.")+'</desc>'+parts.join("\n")+'</svg>\n';
 }

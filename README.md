@@ -6,16 +6,23 @@ await world.run();
 
 </div>
 
-### Hi there.
+### Hi! There
 
 > Debug the life.
-
-[Website](https://ravelloh.com/) · [Email](mailto:me@ravelloh.com)
-
-**Selected projects** — [InsightFlare](https://github.com/RavelloH/InsightFlare) · [NeutralPress](https://github.com/RavelloH/NeutralPress)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./github-metrics.svg">
-  <img alt="GitHub development metrics: stars, contributions, languages and selected projects" src="./github-metrics.svg" width="100%">
+  <img alt="GitHub development metrics: activity, community, repository statistics, issues, pull requests, contributions, languages and featured projects" src="./github-metrics.svg" width="100%">
 </picture>
+
+---
+
+<details>
+<summary align="center"><b>More</b></summary>
+
+- Website: [ravelloh.com](https://ravelloh.com/)
+- Email: [me@ravelloh.com](mailto:me@ravelloh.com)
+- Hope to: `0 Warning(s), 0 Error(s)`
+
+</details>
