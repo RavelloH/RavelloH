@@ -11,3 +11,13 @@ test("both SVGs are deterministic, escaped, and self-contained",()=>{for(const t
 test("history chart appears only with multiple real samples",()=>{const s=snapshot(model);assert.doesNotMatch(render(model,[s],"dark"),/<polyline/);assert.match(render(model,[{...s,date:"2026-12-13",stars:10},s],"dark"),/<polyline/);});
 test("repository issue and pull request states aggregate independently",()=>{assert.deepEqual(repoStatus(model.repos),{issues:[4,16],prs:[6,20,8]});assert.deepEqual(repoStatus([]),{issues:[0,0],prs:[0,0,0]})});
 test("active days and streaks come from contribution dates",()=>{assert.deepEqual(activityDetails(model),{active:1,longest:1,current:1,average:13})});
+test("native icons and full-width independent language and project sections",()=>{
+ for(const theme of ["light","dark"] as const){
+  const svg=render(model,[snapshot(model)],theme);
+  assert.ok((svg.match(/aria-hidden="true"/g)||[]).length>=40);
+  assert.doesNotMatch(svg,/undefined|null</g);
+  const language=svg.match(/<text x="42" y="(\d+)"[^>]*>Languages<\/text>/);
+  const projects=svg.match(/<text x="42" y="(\d+)"[^>]*>Featured repositories<\/text>/);
+  assert.ok(language&&projects&&Number(projects[1])>Number(language[1]));
+ }
+});
