@@ -465,7 +465,7 @@
 <rect x="1106" y="715" width="15" height="15" rx="2" fill="#23823b"/>
 <rect x="1124" y="715" width="15" height="15" rx="2" fill="#17652d"/>
 <text x="1188" y="728" font-size="14" fill="#455565" font-weight="400" text-anchor="end">More</text>
-<text x="12" y="756" font-size="21" fill="#17212b" font-weight="650" text-anchor="start">4,093</text>
+<text x="12" y="756" font-size="21" fill="#17212b" font-weight="650" text-anchor="start">5,199</text>
 <text x="112" y="756" font-size="17" fill="#455565" font-weight="400" text-anchor="start">Commits</text>
 <text x="312" y="756" font-size="21" fill="#17212b" font-weight="650" text-anchor="start">174</text>
 <text x="412" y="756" font-size="17" fill="#455565" font-weight="400" text-anchor="start">Pull requests</text>
