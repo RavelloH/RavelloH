@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1152" viewBox="0 0 1200 1152" role="img" aria-labelledby="title desc" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><title id="title">RavelloH development metrics</title><desc id="desc">2,111 stars, 5,484 rolling-year contributions. Public repository statistics, issue and pull request states, contribution calendar, languages and featured projects.</desc><rect x="0" y="0" width="1200" height="1152" rx="0" fill="#0d1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1152" viewBox="0 0 1200 1152" role="img" aria-labelledby="title desc" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><title id="title">RavelloH development metrics</title><desc id="desc">2,113 stars, 5,577 rolling-year contributions. Public repository statistics, issue and pull request states, contribution calendar, languages and featured projects.</desc><rect x="0" y="0" width="1200" height="1152" rx="0" fill="#0d1117"/>
 <text x="12" y="38" font-size="32" fill="#58a6ff" font-weight="700" text-anchor="start">RavelloH</text>
 <g aria-hidden="true" transform="translate(12 47) scale(1.0625)" fill="#a6b0ba"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Zm7-3.25v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5a.75.75 0 0 1 1.5 0Z"/></g>
 <text x="37" y="63" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">Joined GitHub 2020  /  Debug the life.</text>
 <text x="1188" y="35" font-size="14" fill="#a6b0ba" font-weight="600" text-anchor="end">GITHUB / DEVELOPMENT</text>
-<text x="1188" y="62" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="end">Updated 2026-12-24 UTC</text>
+<text x="1188" y="62" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="end">Updated 2026-12-25 UTC</text>
 <line x1="12" y1="80" x2="1188" y2="80" stroke="#303b48"/>
 <g aria-hidden="true" transform="translate(12 99) scale(1.5)" fill="#a6b0ba"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/></g>
-<text x="46" y="126" font-size="35" fill="#e6edf3" font-weight="650" text-anchor="start">2,111</text>
+<text x="46" y="126" font-size="35" fill="#e6edf3" font-weight="650" text-anchor="start">2,113</text>
 <text x="12" y="148" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">Stars received</text>
 <g aria-hidden="true" transform="translate(312 99) scale(1.5)" fill="#a6b0ba"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></g>
 <text x="346" y="126" font-size="35" fill="#e6edf3" font-weight="650" text-anchor="start">58</text>
@@ -29,13 +29,13 @@
 <text x="812" y="217" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">Public originals</text>
 <g aria-hidden="true" transform="translate(12 231) scale(1.0625)" fill="#a6b0ba"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/></g>
 <text x="37" y="246" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">Public PRs opened</text>
-<text x="362" y="246" font-size="18" fill="#e6edf3" font-weight="550" text-anchor="end">246</text>
+<text x="362" y="246" font-size="18" fill="#e6edf3" font-weight="550" text-anchor="end">282</text>
 <g aria-hidden="true" transform="translate(12 256) scale(1.0625)" fill="#a6b0ba"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></g>
 <text x="37" y="271" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">Public issues opened</text>
 <text x="362" y="271" font-size="18" fill="#e6edf3" font-weight="550" text-anchor="end">55</text>
 <g aria-hidden="true" transform="translate(12 281) scale(1.0625)" fill="#a6b0ba"><path d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0 1 13.25 12H9.06l-2.573 2.573A1.458 1.458 0 0 1 4 13.543V12H2.75A1.75 1.75 0 0 1 1 10.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h4.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"/></g>
 <text x="37" y="296" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">Issue comments</text>
-<text x="362" y="296" font-size="18" fill="#e6edf3" font-weight="550" text-anchor="end">175</text>
+<text x="362" y="296" font-size="18" fill="#e6edf3" font-weight="550" text-anchor="end">210</text>
 <g aria-hidden="true" transform="translate(12 306) scale(1.0625)" fill="#a6b0ba"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1ZM1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25Zm13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/></g>
 <text x="37" y="321" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">Discussions started</text>
 <text x="362" y="321" font-size="18" fill="#e6edf3" font-weight="550" text-anchor="end">12</text>
@@ -65,13 +65,13 @@
 <text x="1162" y="271" font-size="18" fill="#e6edf3" font-weight="550" text-anchor="end">45</text>
 <g aria-hidden="true" transform="translate(812 281) scale(1.0625)" fill="#a6b0ba"><path d="M1 3.5c0-.626.292-1.165.7-1.59.406-.422.956-.767 1.579-1.041C4.525.32 6.195 0 8 0c1.805 0 3.475.32 4.722.869.622.274 1.172.62 1.578 1.04.408.426.7.965.7 1.591v9c0 .626-.292 1.165-.7 1.59-.406.422-.956.767-1.579 1.041C11.476 15.68 9.806 16 8 16c-1.805 0-3.475-.32-4.721-.869-.623-.274-1.173-.62-1.579-1.04-.408-.426-.7-.965-.7-1.591Zm1.5 0c0 .133.058.318.282.551.227.237.591.483 1.101.707C4.898 5.205 6.353 5.5 8 5.5c1.646 0 3.101-.295 4.118-.742.508-.224.873-.471 1.1-.708.224-.232.282-.417.282-.55 0-.133-.058-.318-.282-.551-.227-.237-.591-.483-1.101-.707C11.102 1.795 9.647 1.5 8 1.5c-1.646 0-3.101.295-4.118.742-.508.224-.873.471-1.1.708-.224.232-.282.417-.282.55Zm0 4.5c0 .133.058.318.282.551.227.237.591.483 1.101.707C4.898 9.705 6.353 10 8 10c1.646 0 3.101-.295 4.118-.742.508-.224.873-.471 1.1-.708.224-.232.282-.417.282-.55V5.724c-.241.15-.503.286-.778.407C11.475 6.68 9.805 7 8 7c-1.805 0-3.475-.32-4.721-.869a6.15 6.15 0 0 1-.779-.407Zm0 2.225V12.5c0 .133.058.318.282.55.227.237.592.484 1.1.708 1.016.447 2.471.742 4.118.742 1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.275c-.241.15-.503.285-.778.406-1.247.549-2.917.869-4.722.869-1.805 0-3.475-.32-4.721-.869a6.327 6.327 0 0 1-.779-.406Z"/></g>
 <text x="837" y="296" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">Disk usage</text>
-<text x="1162" y="296" font-size="18" fill="#e6edf3" font-weight="550" text-anchor="end">15.57 GiB</text>
+<text x="1162" y="296" font-size="18" fill="#e6edf3" font-weight="550" text-anchor="end">15.68 GiB</text>
 <g aria-hidden="true" transform="translate(812 306) scale(1.0625)" fill="#a6b0ba"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></g>
 <text x="837" y="321" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">Issues</text>
 <text x="1162" y="321" font-size="18" fill="#e6edf3" font-weight="550" text-anchor="end">58</text>
 <g aria-hidden="true" transform="translate(812 331) scale(1.0625)" fill="#a6b0ba"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/></g>
 <text x="837" y="346" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">Pull requests</text>
-<text x="1162" y="346" font-size="18" fill="#e6edf3" font-weight="550" text-anchor="end">399</text>
+<text x="1162" y="346" font-size="18" fill="#e6edf3" font-weight="550" text-anchor="end">473</text>
 <line x1="12" y1="365" x2="1188" y2="365" stroke="#303b48"/>
 <g aria-hidden="true" transform="translate(12 376) scale(1.3125)" fill="#58a6ff"><path d="M6 2c.306 0 .582.187.696.471L10 10.731l1.304-3.26A.751.751 0 0 1 12 7h3.25a.75.75 0 0 1 0 1.5h-2.742l-1.812 4.528a.751.751 0 0 1-1.392 0L6 4.77 4.696 8.03A.75.75 0 0 1 4 8.5H.75a.75.75 0 0 1 0-1.5h2.742l1.812-4.529A.751.751 0 0 1 6 2Z"/></g>
 <text x="42" y="394" font-size="21" fill="#58a6ff" font-weight="600" text-anchor="start">Issues &amp; pull requests</text>
@@ -90,24 +90,23 @@
 <text x="322" y="471" font-size="16" fill="#a6b0ba" font-weight="400" text-anchor="start">Closed</text>
 <text x="322" y="493" font-size="23" fill="#e6edf3" font-weight="600" text-anchor="start">50</text>
 <rect x="620" y="437" width="568" height="10" rx="1" fill="#21262d"/>
-<rect x="620" y="437" width="18.506265664160402" height="10" rx="0" fill="#3fb950"/>
-<rect x="638.5062656641604" y="437" width="401.4436090225564" height="10" rx="0" fill="#bc8cff"/>
-<rect x="1039.9498746867168" y="437" width="148.05012531328322" height="10" rx="0" fill="#f85149"/>
+<rect x="620" y="437" width="32.422832980972515" height="10" rx="0" fill="#3fb950"/>
+<rect x="652.4228329809725" y="437" width="409.48837209302326" height="10" rx="0" fill="#bc8cff"/>
+<rect x="1061.911205073996" y="437" width="126.08879492600423" height="10" rx="0" fill="#f85149"/>
 <g aria-hidden="true" transform="translate(620 456) scale(1.125)" fill="#3fb950"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/></g>
 <text x="646" y="471" font-size="16" fill="#a6b0ba" font-weight="400" text-anchor="start">Open</text>
-<text x="646" y="493" font-size="23" fill="#e6edf3" font-weight="600" text-anchor="start">13</text>
+<text x="646" y="493" font-size="23" fill="#e6edf3" font-weight="600" text-anchor="start">27</text>
 <g aria-hidden="true" transform="translate(809.3333333333334 456) scale(1.125)" fill="#bc8cff"><path d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z"/></g>
 <text x="835.3333333333334" y="471" font-size="16" fill="#a6b0ba" font-weight="400" text-anchor="start">Merged</text>
-<text x="835.3333333333334" y="493" font-size="23" fill="#e6edf3" font-weight="600" text-anchor="start">282</text>
+<text x="835.3333333333334" y="493" font-size="23" fill="#e6edf3" font-weight="600" text-anchor="start">341</text>
 <g aria-hidden="true" transform="translate(998.6666666666667 456) scale(1.125)" fill="#f85149"><path d="M3.25 1A2.25 2.25 0 0 1 4 5.372v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.251 2.251 0 0 1 3.25 1Zm9.5 5.5a.75.75 0 0 1 .75.75v3.378a2.251 2.251 0 1 1-1.5 0V7.25a.75.75 0 0 1 .75-.75Zm-2.03-5.273a.75.75 0 0 1 1.06 0l.97.97.97-.97a.748.748 0 0 1 1.265.332.75.75 0 0 1-.205.729l-.97.97.97.97a.751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018l-.97-.97-.97.97a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734l.97-.97-.97-.97a.75.75 0 0 1 0-1.06ZM2.5 3.25a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0ZM3.25 12a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm9.5 0a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Z"/></g>
 <text x="1024.6666666666667" y="471" font-size="16" fill="#a6b0ba" font-weight="400" text-anchor="start">Closed</text>
-<text x="1024.6666666666667" y="493" font-size="23" fill="#e6edf3" font-weight="600" text-anchor="start">104</text>
+<text x="1024.6666666666667" y="493" font-size="23" fill="#e6edf3" font-weight="600" text-anchor="start">105</text>
 <line x1="12" y1="514" x2="1188" y2="514" stroke="#303b48"/>
 <g aria-hidden="true" transform="translate(12 524) scale(1.3125)" fill="#58a6ff"><path d="M4.75 0a.75.75 0 0 1 .75.75V2h5V.75a.75.75 0 0 1 1.5 0V2h1.25c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 16H2.75A1.75 1.75 0 0 1 1 14.25V3.75C1 2.784 1.784 2 2.75 2H4V.75A.75.75 0 0 1 4.75 0ZM2.5 7.5v6.75c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V7.5Zm10.75-4H2.75a.25.25 0 0 0-.25.25V6h11V3.75a.25.25 0 0 0-.25-.25Z"/></g>
 <text x="42" y="542" font-size="21" fill="#58a6ff" font-weight="600" text-anchor="start">Contributions</text>
-<text x="1188" y="542" font-size="18" fill="#e6edf3" font-weight="500" text-anchor="end">5,484 contributions · rolling year</text>
+<text x="1188" y="542" font-size="18" fill="#e6edf3" font-weight="500" text-anchor="end">5,577 contributions · rolling year</text>
 <text x="12" y="568" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="start">Dec</text>
-<rect x="12.00" y="654" width="17.50" height="17.50" rx="2" fill="#21262d"><title>2025-12-25: 0 contributions</title></rect>
 <rect x="12.00" y="673" width="17.50" height="17.50" rx="2" fill="#21262d"><title>2025-12-26: 0 contributions</title></rect>
 <rect x="12.00" y="692" width="17.50" height="17.50" rx="2" fill="#21262d"><title>2025-12-27: 0 contributions</title></rect>
 <rect x="34.19" y="578" width="17.50" height="17.50" rx="2" fill="#0e4429"><title>2025-12-28: 4 contributions</title></rect>
@@ -482,9 +481,10 @@
 <rect x="1165.81" y="597" width="17.50" height="17.50" rx="2" fill="#0e4429"><title>2026-12-21: 1 contributions</title></rect>
 <rect x="1165.81" y="616" width="17.50" height="17.50" rx="2" fill="#0e4429"><title>2026-12-22: 13 contributions</title></rect>
 <rect x="1165.81" y="635" width="17.50" height="17.50" rx="2" fill="#0e4429"><title>2026-12-23: 18 contributions</title></rect>
-<rect x="1165.81" y="654" width="17.50" height="17.50" rx="2" fill="#0e4429"><title>2026-12-24: 17 contributions</title></rect>
+<rect x="1165.81" y="654" width="17.50" height="17.50" rx="2" fill="#39d353"><title>2026-12-24: 69 contributions</title></rect>
+<rect x="1165.81" y="673" width="17.50" height="17.50" rx="2" fill="#26a641"><title>2026-12-25: 41 contributions</title></rect>
 <g aria-hidden="true" transform="translate(12 713) scale(1.0625)" fill="#a6b0ba"><path d="M9.533.753V.752c.217 2.385 1.463 3.626 2.653 4.81C13.37 6.74 14.498 7.863 14.498 10c0 3.5-3 6-6.5 6S1.5 13.512 1.5 10c0-1.298.536-2.56 1.425-3.286.376-.308.862 0 1.035.454C4.46 8.487 5.581 8.419 6 8c.282-.282.341-.811-.003-1.5C4.34 3.187 7.035.75 8.77.146c.39-.137.726.194.763.607ZM7.998 14.5c2.832 0 5-1.98 5-4.5 0-1.463-.68-2.19-1.879-3.383l-.036-.037c-1.013-1.008-2.3-2.29-2.834-4.434-.322.256-.63.579-.864.953-.432.696-.621 1.58-.046 2.73.473.947.67 2.284-.278 3.232-.61.61-1.545.84-2.403.633a2.79 2.79 0 0 1-1.436-.874A3.198 3.198 0 0 0 3 10c0 2.53 2.164 4.5 4.998 4.5Z"/></g>
-<text x="37" y="728" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">297 active days · 68 day longest streak · 68 day current streak · 15.0 / day</text>
+<text x="37" y="728" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">298 active days · 69 day longest streak · 69 day current streak · 15.3 / day</text>
 <text x="1010" y="728" font-size="14" fill="#a6b0ba" font-weight="400" text-anchor="start">Less</text>
 <rect x="1052" y="715" width="15" height="15" rx="2" fill="#21262d"/>
 <rect x="1070" y="715" width="15" height="15" rx="2" fill="#0e4429"/>
@@ -493,10 +493,10 @@
 <rect x="1124" y="715" width="15" height="15" rx="2" fill="#39d353"/>
 <text x="1188" y="728" font-size="14" fill="#a6b0ba" font-weight="400" text-anchor="end">More</text>
 <g aria-hidden="true" transform="translate(12 739) scale(1.1875)" fill="#a6b0ba"><path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/></g>
-<text x="39" y="756" font-size="21" fill="#e6edf3" font-weight="650" text-anchor="start">5,245</text>
+<text x="39" y="756" font-size="21" fill="#e6edf3" font-weight="650" text-anchor="start">5,302</text>
 <text x="132" y="756" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">Commits</text>
 <g aria-hidden="true" transform="translate(312 739) scale(1.1875)" fill="#a6b0ba"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/></g>
-<text x="339" y="756" font-size="21" fill="#e6edf3" font-weight="650" text-anchor="start">208</text>
+<text x="339" y="756" font-size="21" fill="#e6edf3" font-weight="650" text-anchor="start">244</text>
 <text x="432" y="756" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">Pull requests</text>
 <g aria-hidden="true" transform="translate(612 739) scale(1.1875)" fill="#a6b0ba"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></g>
 <text x="639" y="756" font-size="21" fill="#e6edf3" font-weight="650" text-anchor="start">1</text>
@@ -509,19 +509,19 @@
 <text x="42" y="802" font-size="21" fill="#58a6ff" font-weight="600" text-anchor="start">Languages</text>
 <text x="1188" y="802" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="end">Share of repository code by bytes</text>
 <rect x="12" y="817" width="1176" height="11" rx="1" fill="#21262d"/>
-<rect x="12" y="817" width="1051.0605009987723" height="11" rx="0" fill="#3178c6"/>
-<rect x="1063.0605009987723" y="817" width="73.1705010680658" height="11" rx="0" fill="#f1e05a"/>
-<rect x="1136.231002066838" y="817" width="15.447024754811022" height="11" rx="0" fill="#3572A5"/>
-<rect x="1151.6780268216492" y="817" width="14.144817565792664" height="11" rx="0" fill="#663399"/>
-<rect x="1165.8228443874418" y="817" width="10.681733554904756" height="11" rx="0" fill="#7355dd"/>
-<rect x="1176.5045779423465" y="817" width="6.185055866361691" height="11" rx="0" fill="#438eff"/>
-<rect x="1182.689633808708" y="817" width="5.3103661912918145" height="11" rx="0" fill="#89929b"/>
+<rect x="12" y="817" width="1053.765938721942" height="11" rx="0" fill="#3178c6"/>
+<rect x="1065.765938721942" y="817" width="71.35907318773825" height="11" rx="0" fill="#f1e05a"/>
+<rect x="1137.12501190968" y="817" width="15.060968886349523" height="11" rx="0" fill="#3572A5"/>
+<rect x="1152.1859807960295" y="817" width="14.191120557132722" height="11" rx="0" fill="#663399"/>
+<rect x="1166.3771013531623" y="817" width="10.414773024338588" height="11" rx="0" fill="#7355dd"/>
+<rect x="1176.7918743775008" y="817" width="6.030477418286927" height="11" rx="0" fill="#438eff"/>
+<rect x="1182.8223517957877" y="817" width="5.1776482042121845" height="11" rx="0" fill="#89929b"/>
 <rect x="12" y="845" width="10" height="10" rx="1" fill="#3178c6" stroke="#303b48"/>
 <text x="29" y="855" font-size="16" fill="#e6edf3" font-weight="400" text-anchor="start">TypeScript</text>
-<text x="29" y="875" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="start">89.4%</text>
+<text x="29" y="875" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="start">89.6%</text>
 <rect x="180" y="845" width="10" height="10" rx="1" fill="#f1e05a" stroke="#303b48"/>
 <text x="197" y="855" font-size="16" fill="#e6edf3" font-weight="400" text-anchor="start">JavaScript</text>
-<text x="197" y="875" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="start">6.2%</text>
+<text x="197" y="875" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="start">6.1%</text>
 <rect x="348" y="845" width="10" height="10" rx="1" fill="#3572A5" stroke="#303b48"/>
 <text x="365" y="855" font-size="16" fill="#e6edf3" font-weight="400" text-anchor="start">Python</text>
 <text x="365" y="875" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="start">1.3%</text>
@@ -536,21 +536,21 @@
 <text x="869" y="875" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="start">0.5%</text>
 <rect x="1020" y="845" width="10" height="10" rx="1" fill="#89929b" stroke="#303b48"/>
 <text x="1037" y="855" font-size="16" fill="#e6edf3" font-weight="400" text-anchor="start">Other</text>
-<text x="1037" y="875" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="start">0.5%</text>
+<text x="1037" y="875" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="start">0.4%</text>
 <line x1="12" y1="891" x2="1188" y2="891" stroke="#303b48"/>
 <g aria-hidden="true" transform="translate(12 901) scale(1.3125)" fill="#58a6ff"><path d="M3 2.75C3 1.784 3.784 1 4.75 1h6.5c.966 0 1.75.784 1.75 1.75v11.5a.75.75 0 0 1-1.227.579L8 11.722l-3.773 3.107A.751.751 0 0 1 3 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.91l3.023-2.489a.75.75 0 0 1 .954 0l3.023 2.49V2.75a.25.25 0 0 0-.25-.25Z"/></g>
 <text x="42" y="919" font-size="21" fill="#58a6ff" font-weight="600" text-anchor="start">Featured repositories</text>
 <g aria-hidden="true" transform="translate(12 931) scale(1.1875)" fill="#a6b0ba"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></g>
 <text x="39" y="948" font-size="20" fill="#58a6ff" font-weight="600" text-anchor="start">InsightFlare</text>
 <g aria-hidden="true" transform="translate(395 933) scale(1)" fill="#a6b0ba"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/></g>
-<text x="419" y="948" font-size="17" fill="#e6edf3" font-weight="500" text-anchor="start">798</text>
+<text x="419" y="948" font-size="17" fill="#e6edf3" font-weight="500" text-anchor="start">799</text>
 <g aria-hidden="true" transform="translate(498 933) scale(1)" fill="#a6b0ba"><path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/></g>
 <text x="580" y="948" font-size="17" fill="#e6edf3" font-weight="500" text-anchor="end">34</text>
 <text x="39" y="970" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">Privacy-friendly web analytics on Cloudflare</text>
 <g aria-hidden="true" transform="translate(39 980) scale(0.9375)" fill="#3fb950"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></g>
 <text x="61" y="994" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="start">2 open / 9 closed</text>
 <g aria-hidden="true" transform="translate(242 980) scale(0.9375)" fill="#a6b0ba"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/></g>
-<text x="263" y="994" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="start">3 open / 188 merged / 80 closed</text>
+<text x="263" y="994" font-size="15" fill="#a6b0ba" font-weight="400" text-anchor="start">17 open / 247 merged / 81 closed</text>
 <g aria-hidden="true" transform="translate(620 931) scale(1.1875)" fill="#a6b0ba"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></g>
 <text x="647" y="948" font-size="20" fill="#58a6ff" font-weight="600" text-anchor="start">NeutralPress</text>
 <g aria-hidden="true" transform="translate(1003 933) scale(1)" fill="#a6b0ba"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/></g>
@@ -565,9 +565,9 @@
 <line x1="12" y1="1008" x2="1188" y2="1008" stroke="#303b48"/>
 <g aria-hidden="true" transform="translate(12 1019) scale(1.3125)" fill="#58a6ff"><path d="M1.5 1.75V13.5h13.75a.75.75 0 0 1 0 1.5H.75a.75.75 0 0 1-.75-.75V1.75a.75.75 0 0 1 1.5 0Zm14.28 2.53-5.25 5.25a.75.75 0 0 1-1.06 0L7 7.06 4.28 9.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.25-3.25a.75.75 0 0 1 1.06 0L10 7.94l4.72-4.72a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"/></g>
 <text x="42" y="1037" font-size="21" fill="#58a6ff" font-weight="600" text-anchor="start">Star growth</text>
-<text x="1188" y="1037" font-size="18" fill="#e6edf3" font-weight="500" text-anchor="end">+1 net stars</text>
+<text x="1188" y="1037" font-size="18" fill="#e6edf3" font-weight="500" text-anchor="end">+3 net stars</text>
 <line x1="12" y1="1103" x2="1188" y2="1103" stroke="#303b48"/>
-<polyline points="12.00,1059.09 129.60,1100.00 247.20,1100.00 364.80,1091.82 482.40,1087.73 600.00,1100.00 717.60,1095.91 835.20,1067.27 952.80,1059.09 1070.40,1055.00 1188.00,1055.00" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="12.00,1065.38 118.91,1100.00 225.82,1100.00 332.73,1093.08 439.64,1089.62 546.55,1100.00 653.45,1096.54 760.36,1072.31 867.27,1065.38 974.18,1061.92 1081.09,1061.92 1188.00,1055.00" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round"/>
 <text x="12" y="1124" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="start">2026-12-14 · 2,110</text>
-<text x="1188" y="1124" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="end">2026-12-24 · 2,111</text>
+<text x="1188" y="1124" font-size="17" fill="#a6b0ba" font-weight="400" text-anchor="end">2026-12-25 · 2,113</text>
 <text x="1188" y="1143" font-size="12" fill="#a6b0ba" font-weight="500" text-anchor="end">SOURCE: GITHUB GRAPHQL API</text></svg>
